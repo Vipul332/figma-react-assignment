@@ -1,0 +1,32 @@
+.offer {
+  padding-block: var(--space-9);
+}
+
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.flowLine {
+  position: absolute;
+  right: 0;
+  top: -30px;
+  width: min(40%, 420px);
+  height: auto;
+  z-index: 0;
+}
+
+.list {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 700px) {
+  .flowLine {
+    display: none;
+  }
+}

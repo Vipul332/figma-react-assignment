@@ -1,0 +1,39 @@
+.card {
+  position: relative;
+  margin: 0;
+  background-color: var(--color-section-mint);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-7);
+  max-width: 640px;
+  text-align: center;
+}
+
+.quoteMark,
+.quoteMarkEnd {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1;
+  color: rgba(15, 15, 13, 0.25);
+}
+
+.quoteMarkEnd {
+  display: inline-block;
+  transform: translateY(6px);
+}
+
+.quote {
+  margin: var(--space-3) 0;
+}
+
+.quote p {
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-normal);
+  color: var(--color-text);
+}
+
+.author {
+  margin-top: var(--space-4);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  font-size: var(--fs-small);
+}

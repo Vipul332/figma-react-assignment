@@ -1,0 +1,77 @@
+.split {
+  display: grid;
+  grid-template-columns: minmax(280px, 480px) 1fr;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.imageRight {
+  grid-template-columns: 1fr minmax(280px, 480px);
+}
+
+.imageRight .imageColumn {
+  order: 2;
+}
+
+.imageRight .textColumn {
+  order: 1;
+}
+
+.imageColumn {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.imageColumn img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: var(--shadow-lg);
+}
+
+.textColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-weight: 500;
+  color: var(--color-text);
+  width: fit-content;
+  transition: gap var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard);
+}
+
+.link:hover {
+  gap: var(--space-4);
+  color: var(--color-accent-green-strong);
+}
+
+.linkArrow {
+  width: 44px;
+  height: auto;
+}
+
+@media (max-width: 860px) {
+  .split,
+  .imageRight {
+    grid-template-columns: 1fr;
+  }
+
+  .imageRight .imageColumn,
+  .imageRight .textColumn,
+  .imageColumn,
+  .textColumn {
+    order: initial;
+  }
+
+  .imageColumn img {
+    max-width: 340px;
+    margin-inline: auto;
+  }
+}
